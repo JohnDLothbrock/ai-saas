@@ -5,7 +5,9 @@ export default function Home() {
     <> 
       <p className="text-6xl font-bold text-green-500 text-center mt-10">
         AI SaaS application is under development. Please check back later for updates!</p>
-      <Button variant="destructive" text>Click me</Button>
+      <Button variant="destructive" size="lg">
+        Click me
+      </Button>
     </>
     
   )
