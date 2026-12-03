@@ -1,6 +1,8 @@
 
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+
+// @ts-ignore - Next.js handles global CSS imports
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
