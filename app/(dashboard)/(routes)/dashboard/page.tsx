@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 
-export default function Home() {
+export default function Dashboardpage() {
     return (
         <>
             <p className="text-6xl font-bold text-green-500 text-center mt-10">
